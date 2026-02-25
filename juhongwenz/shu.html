@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>橘红树领养计划 - 一橘千益</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #f8f8f8;
+        }
+        /* 顶部导航栏（严格匹配原图） */
+        header {
+            background-color: #f29c33; /* 橙色顶部条 */
+            color: #fff;
+            padding: 10px 20px;
+        }
+        .header-top {
+            text-align: center;
+            font-size: 18px;
+            letter-spacing: 2px;
+            color: #fff;
+        }
+        .nav-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #fff; /* 导航栏白色背景 */
+            padding: 10px 20px;
+            margin: 0 -20px;
+            margin-top: 10px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo i {
+            color: #000;
+            font-size: 20px;
+        }
+        .logo-text {
+            line-height: 1.2;
+            color: #000;
+        }
+        .logo-text span:first-child {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .logo-text span:last-child {
+            font-size: 14px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+        .nav-links a {
+            color: #000;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 14px;
+            color: #000;
+        }
+        /* 主体内容容器 */
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #fff;
+        }
+        /* 领养计划头部 */
+        .adopt-header {
+            padding: 40px 30px 20px;
+            text-align: center;
+        }
+        .adopt-header h1 {
+            font-size: 32px;
+            color: #556b2f; /* 绿色标题 */
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+        .adopt-header .subtitle {
+            font-size: 18px;
+            color: #b8860b; /* 金色副标题 */
+            margin-bottom: 20px;
+        }
+        .adopt-header p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.8;
+            text-align: left;
+        }
+        /* 第一部分：线上领养（左图右文） */
+        .online-adopt {
+            display: flex;
+            border-top: 1px solid #eee;
+        }
+        .online-img {
+            width: 50%;
+        }
+        .online-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .online-info {
+            width: 50%;
+            padding: 30px;
+        }
+        .online-info h3 {
+            font-size: 16px;
+            color: #556b2f;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .online-info p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+        /* 图标选项区（带链接，严格匹配原图样式） */
+        .icon-options {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-bottom: 10px;
+        }
+        .icon-item {
+            text-align: center;
+            cursor: pointer; /* 鼠标悬浮手型 */
+        }
+        .icon-item i {
+            font-size: 36px;
+            margin-bottom: 8px;
+            display: block;
+            color: #556b2f; /* 图标主色 */
+        }
+        /* 区分群体、公益图标颜色（匹配原图） */
+        .icon-item.group i {
+            color: #4682b4;
+        }
+        .icon-item.public i {
+            color: #ff69b4;
+        }
+        .icon-item span {
+            font-size: 14px;
+            color: #666;
+        }
+        .option-tip {
+            font-size: 13px;
+            color: #666;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        /* 第二部分：线下领养（左文右图） */
+        .offline-adopt {
+            display: flex;
+            border-top: 1px solid #eee;
+        }
+        .offline-info {
+            width: 50%;
+            padding: 30px;
+        }
+        .offline-info h3 {
+            font-size: 16px;
+            color: #556b2f;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .offline-info p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.8;
+        }
+        .offline-img {
+            width: 50%;
+        }
+        .offline-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* 底部信息（严格匹配原图） */
+        footer {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20px 30px;
+            border-top: 1px solid #eee;
+        }
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        .footer-links a {
+            display: block;
+            color: #669933; /* 绿色政策链接 */
+            text-decoration: none;
+            font-size: 12px;
+            margin-bottom: 5px;
+        }
+        .footer-contact {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.6;
+        }
+        .copyright {
+            background-color: #f29c33;
+            color: #fff;
+            text-align: center;
+            padding: 8px 0;
+            font-size: 12px;
+            margin: 0 -30px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header>
+        <div class="header-top">
+            本草芳华藏橘韵，温养身心伴日常
+        </div>
+        <div class="nav-bar">
+            <div class="logo">
+                <i>❤️</i>
+                <div class="logo-text">
+                    <span>Lingnan</span><br>
+                    <span>gem</span>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="zhuye.html">主页</a >
+                <a href="juhongwenhua.html">橘红文化体验</a >
+                <a href="产品.html">产品选购</a >
+                <a href="huiyuan.html">订制会员计划</a >
+                <a href="联系我们.html">More</a >
+            </div>
+            <div class="nav-right">
+                <span>👤 35688_</span>
+                <span>🛍️</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <main>
+        <!-- 领养计划头部 -->
+        <div class="adopt-header">
+            <h1>橘红树领养计划</h1>
+            <div class="subtitle">一树一认养，一护一初心</div>
+            <p>每一次参与，都是对自然的温柔守护；每一份心念，都能让生命更加葱郁。无论是线下相聚，亲手浇灌一片绿荫，还是线上相伴，云端守护一段成长，我们都以最真诚的方式，与土地相拥，与生命同行。愿每一棵橘红树，都因爱而枝繁叶茂；愿每一份温暖，都能在时光里生根发芽。邀你一同，以心养树，以爱传情，让化橘红在这片土地上，因守护而盛放，因陪伴而长久。</p >
+        </div>
+
+        <!-- 线上领养板块 -->
+        <div class="online-adopt">
+            <div class="online-img">
+                <!-- 替换为你实际的橘红树叶图片链接 -->
+                <img src="https://img.shetu66.com/2024/02/01/170676334993936325.png?x-oss-process=image/resize,h_900/format,webp" alt="橘红树叶">
+            </div>
+            <div class="online-info">
+                <h3>🌿 线上领养·云端相伴</h3>
+                <p>线上支持个人、群体、公益三种参与方式，足不出户即可线上守护橘红树，实时见证树木成长，让公益不受距离限制，随时随地都能传递温暖与心意。</p >
+                
+                <!-- 可点击图标（核心需求：分别带独立链接） -->
+                <div class="icon-options">
+                    <!-- 个人图标链接：替换为你的个人领养页面地址 -->
+                    <a href="线上个人种树.html" class="icon-item" target="_self">
+                        <i>🌱</i>
+                        <span>个人</span>
+                    </a >
+                    <!-- 群体图标链接：替换为你的群体领养页面地址 -->
+                    <a href="线上群体种树.html" class="icon-item group" target="_self">
+                        <i>👥</i>
+                        <span>群体</span>
+                    </a >
+                    <!-- 公益图标链接：替换为你的公益领养页面地址 -->
+                    <a href="线上公益种树.html" class="icon-item public" target="_self">
+                        <i>💖</i>
+                        <span>公益</span>
+                    </a >
+                </div>
+
+                <div class="option-tip">针对不同渠道，请点击所代表的图形</div>
+            </div>
+        </div>
+
+        <!-- 线下领养板块 -->
+        <div class="offline-adopt">
+            <div class="offline-info">
+                <h3>🌿 线下领养·同心守护</h3>
+                <p>线下设有团队专属领养与公益共养两种方式。团队可携手认养一棵橘红树，悬挂专属铭牌，赋予树木团队名字与意义，让集体记忆在林间生长；也可共同参与公益树养护，只需一份小小的肥料心意，就能为树木助力成长，每一份微小善意，都能汇聚成温暖大爱。</p >
+            </div>
+            <div class="offline-img">
+                <!-- 替换为你实际的橘红树林图片链接 -->
+                <img src="https://img1.baidu.com/it/u=4114595940,10077790&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500" alt="橘红树林">
+            </div>
+        </div>
+    </main>
+
+    <!-- 底部信息 -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-links">
+                <a href="tuikuang.html">退款政策</a >
+                <a href="yin si z c.html">隐私政策</a >
+                <a href="peisong.html">配送政策</a >
+            </div>
+            <div class="footer-contact">
+                <p>基地地址：<br>广东省茂名市化州市<br>橘红核心产区产业园</p >
+                <p>联系方式：<br>邮箱：359886235@qq.com<br>电话：18630768887</p >
+            </div>
+        </div>
+        <div class="copyright">
+            版权信息 © 2026 一橘千益工作室 版权所有
+        </div>
+    </footer>
+</body>
+</html>

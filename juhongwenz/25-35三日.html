@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>25-35岁三日橘红文化体验</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #fafafa;
+            padding: 20px 10px;
+        }
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 35px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            position: relative;
+            overflow: hidden;
+        }
+        /* 还原Wix风格点缀圆点 */
+        .dot {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            z-index: 0;
+            opacity: 0.6;
+        }
+        .dot-brown { background-color: #d4b59e; }
+        .dot-green { background-color: #8cc269; }
+        .dot1 { top: 12%; left: 4%; }
+        .dot2 { top: 28%; right: 6%; }
+        .dot3 { top: 45%; left: 18%; }
+        .dot4 { top: 62%; right: 22%; }
+        .dot5 { top: 78%; left: 8%; }
+        .dot6 { top: 90%; right: 15%; }
+
+        /* 标题与按钮样式 */
+        h1 {
+            text-align: center;
+            color: #2d6a4f;
+            font-size: 26px;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        .buy-btn {
+            display: block;
+            width: 110px;
+            height: 34px;
+            line-height: 34px;
+            background-color: #40916c;
+            color: #fff;
+            text-align: center;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            margin: 0 auto 35px;
+            position: relative;
+            z-index: 1;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* 核心项目区域 */
+        .core-projects {
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        .project-img {
+            flex: 0 0 280px;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .project-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .project-text {
+            flex: 1;
+        }
+        h2 {
+            color: #2d6a4f;
+            font-size: 17px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+            color: #333;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+
+        /* 行程总规则 */
+        .trip-rule {
+            text-align: center;
+            color: #2d6a4f;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* 每日行程标题 */
+        .day-title {
+            color: #2d6a4f;
+            font-size: 19px;
+            text-align: center;
+            margin: 45px 0 25px;
+            font-weight: 600;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* 行程时间表 */
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+        .schedule-table th, .schedule-table td {
+            padding: 10px 12px;
+            text-align: left;
+            font-size: 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .schedule-table th {
+            width: 180px;
+            color: #2d6a4f;
+            font-weight: 500;
+        }
+        .schedule-table td {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 响应式适配（手机端） */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 15px;
+            }
+            .core-projects {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .project-img {
+                flex: none;
+                width: 100%;
+            }
+            .schedule-table th {
+                width: 120px;
+            }
+            h1 {
+                font-size: 22px;
+            }
+            .day-title {
+                font-size: 17px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 点缀圆点 -->
+        <div class="dot dot-brown dot1"></div>
+        <div class="dot dot-green dot2"></div>
+        <div class="dot dot-brown dot3"></div>
+        <div class="dot dot-green dot4"></div>
+        <div class="dot dot-brown dot5"></div>
+        <div class="dot dot-green dot6"></div>
+
+        <!-- 标题与购买按钮 -->
+        <h1>25-35岁三日橘红文化体验</h1>
+        <a href="juhongwenhua.html" class="buy-btn">返回</a >
+
+        <!-- 核心必做&选做项目 -->
+        <div class="core-projects">
+            <div class="project-img">
+                <!-- 替换为你自己的橘红主题图片链接 -->
+                <img src="https://q5.itc.cn/q_70/images03/20250113/f7a1353eb2fd4b48b66f288ac152b67b.jpeg" alt="橘红文化体验">
+            </div>
+            <div class="project-text">
+                <h2>一、3项必做（核心打卡，强参与+高社交+破认知）</h2>
+                <ul>
+                    <li>1. 橘红知识竞答<br>小组PK答题，积分排名，赢文创礼品</li>
+                    <li>2. 橘红古法炮制<br>亲手完成杀青、去瓤、压扁、烘干，制作专属橘红片</li>
+                    <li>3. 橘红全场景品鉴<br>橘红炖汤、橘红糕、橘红茶、橘红蜜饯等</li>
+                </ul>
+
+                <h2>二、7项选做（按需搭配，覆盖社交/养生/手作/收藏/传播）</h2>
+                <ul>
+                    <li>1. 橘园轻徒步+鲜果采摘<br>漫步橘林、打卡八景，亲手摘鲜果</li>
+                    <li>2. 橘红香氛手作<br>制作香包、香囊、香薰蜡片</li>
+                    <li>3. 都市养生课堂<br>学习橘红搭配禁忌，DIY雪梨汤、陈皮茶</li>
+                    <li>4. 橘红主题台历DIY<br>用模板、贴纸设计专属台历，融入个人照片</li>
+                    <li>5. 橘红封坛纪念<br>定制封坛、刻名封存，约定年限开坛</li>
+                    <li>6. 橘红轻社交围炉煮茶/露营<br>围炉煮茶、烤橘红小食，或橘林露营</li>
+                    <li>7. 橘红非遗影像记录<br>拍摄工艺、橘园、手作过程，现场剪辑短视频</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 行程总规则 -->
+        <div class="trip-rule">3日游（3必做全做 + 7选做中自选5项）</div>
+
+        <!-- 第一日行程 -->
+        <div class="day-title">第一日 初见橘红·破冰启航</div>
+        <table class="schedule-table">
+            <tr>
+                <th>08:00-10:00</th>
+                <td>集合出发+办理入住，前往基地、办理住宿、熟悉环境</td>
+            </tr>
+            <tr>
+                <th>10:00-11:30</th>
+                <td>开营仪式+团队破冰，趣味游戏+分组+规则说明</td>
+            </tr>
+            <tr>
+                <th>11:30-13:00</th>
+                <td>自由午餐/休整，自由用餐，适应环境</td>
+            </tr>
+            <tr>
+                <th>13:00-15:00</th>
+                <td>必做1：橘红知识竞答，小组PK答题，赢取文创礼品</td>
+            </tr>
+            <tr>
+                <th>15:00-17:30</th>
+                <td>选做时段（5选1）<br>可从以下项目中选1项：1.橘红香氛手作（香包/香薰） 2.橘红主题台历DIY</td>
+            </tr>
+            <tr>
+                <th>18:00-20:00</th>
+                <td>选做时段（5选1）<br>可从以下项目中选1项：1.橘红轻社交围炉煮茶 2.橘红非遗影像记录</td>
+            </tr>
+            <tr>
+                <th>20:00-21:00</th>
+                <td>自由活动/休息</td>
+            </tr>
+        </table>
+
+        <!-- 第二日行程 -->
+        <div class="day-title">第二日 深度体验·非遗手作</div>
+        <table class="schedule-table">
+            <tr>
+                <th>08:30-09:00</th>
+                <td>营养早餐</td>
+            </tr>
+            <tr>
+                <th>09:00-11:30</th>
+                <td>必做2：橘红古法炮制，分组完成杀青、去瓤、压扁、烘干，制作专属橘红片</td>
+            </tr>
+            <tr>
+                <th>11:30-13:00</th>
+                <td>选做3：轻徒步/养生课堂</td>
+            </tr>
+            <tr>
+                <th>13:00-15:30</th>
+                <td>选做4：封坛纪念/影像记录</td>
+            </tr>
+            <tr>
+                <th>15:30-17:30</th>
+                <td>自由活动/休闲，晚餐</td>
+            </tr>
+            <tr>
+                <th>18:00-20:30</th>
+                <td>选做5：露营/影像记录</td>
+            </tr>
+            <tr>
+                <th>20:30-21:00</th>
+                <td>自由活动/休息</td>
+            </tr>
+        </table>
+
+        <!-- 第三日行程 -->
+        <div class="day-title">第三日 仪式收官·品鉴总结</div>
+        <table class="schedule-table">
+            <tr>
+                <th>08:30-09:00</th>
+                <td>营养早餐</td>
+            </tr>
+            <tr>
+                <th>09:00-11:00</th>
+                <td>自由体验/休整，可自由参与剩余选做项目或休整</td>
+            </tr>
+            <tr>
+                <th>11:00-12:30</th>
+                <td>必做3：橘红全场景品鉴，橘红养生欢送宴（炖汤、糕品、蜜饯+橘红茶）</td>
+            </tr>
+            <tr>
+                <th>12:30-13:00</th>
+                <td>总结颁奖+合影留念，公布积分、颁奖、大合影</td>
+            </tr>
+            <tr>
+                <th>13:00</th>
+                <td>集合返程</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

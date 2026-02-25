@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>一橘千益 - 化州橘红文化体验</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #ffffff;
+            color: #333333;
+        }
+        /* 顶部橙色通栏 */
+        .top-banner {
+            background-color: #F29C33;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+        /* 导航栏 */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background-color: #ffffff;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo i {
+            color: #000;
+            font-size: 20px;
+        }
+        .logo-text span:first-child {
+            font-size: 16px;
+            font-weight: bold;
+            display: block;
+        }
+        .logo-text span:last-child {
+            font-size: 14px;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 25px;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: #000000;
+            font-size: 14px;
+        }
+        .nav-user {
+            font-size: 14px;
+        }
+        /* 英雄区 Banner */
+        .hero-banner {
+            display: flex;
+            width: 100%;
+            height: 500px;
+            background-color: #f5f5f5;
+        }
+        .hero-left {
+            width: 50%;
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .hero-title {
+            font-size: 36px;
+            color: #F29C33;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        .hero-desc {
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            color: #666;
+        }
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+        }
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-green {
+            background-color: #556B2F;
+            color: #ffffff;
+        }
+        .btn-orange {
+            background-color: #F29C33;
+            color: #ffffff;
+        }
+        .hero-right {
+            width: 50%;
+        }
+        .hero-right img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* 创新板块 */
+        .innovation-section {
+            padding: 60px 30px;
+            text-align: center;
+        }
+        .section-title-en {
+            font-size: 28px;
+            color: #556B2F;
+            margin-bottom: 10px;
+        }
+        .section-title-cn {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        .innovation-cards {
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            flex-wrap: wrap;
+        }
+        .card {
+            width: 180px;
+        }
+        .card-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            overflow: hidden;
+        }
+        .card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .card-title {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        .card-desc {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #666;
+        }
+        /* 本草精华板块 */
+        .herb-section {
+            padding: 40px 30px;
+            text-align: center;
+        }
+        .herb-title {
+            font-size: 24px;
+            color: #556B2F;
+            margin-bottom: 15px;
+        }
+        .herb-desc {
+            font-size: 14px;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            line-height: 1.8;
+        }
+        /* 领养计划板块 */
+        .adopt-section {
+            display: flex;
+            padding: 0 30px 40px;
+            gap: 30px;
+        }
+        .adopt-img {
+            width: 40%;
+        }
+        .adopt-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .adopt-content {
+            width: 60%;
+            padding: 20px 0;
+        }
+        .adopt-title {
+            font-size: 24px;
+            color: #556B2F;
+            margin-bottom: 15px;
+        }
+        .adopt-list {
+            font-size: 14px;
+            line-height: 2;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        /* 轮播图样式 */
+        .carousel {
+            position: relative;
+            width: 100%;
+            height: 250px;
+            background-color: #556B2F;
+            color: #ffffff;
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+        .carousel-inner {
+            display: flex;
+            transition: transform 0.5s ease;
+            height: 100%;
+        }
+        .carousel-item {
+            min-width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 0 20%;
+            text-align: center;
+        }
+        .carousel-name {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #F29C33;
+        }
+        .carousel-desc {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #ffffff;
+            font-size: 24px;
+            cursor: pointer;
+            opacity: 0.7;
+        }
+        .carousel-btn:hover {
+            opacity: 1;
+        }
+        .prev-btn {
+            left: 20px;
+        }
+        .next-btn {
+            right: 20px;
+        }
+        /* 页脚政策链接 */
+        .footer-links {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 30px;
+            font-size: 12px;
+            border-top: 1px solid #eee;
+        }
+        .policy-links a {
+            display: block;
+            color: #556B2F;
+            text-decoration: none;
+            margin-bottom: 5px;
+        }
+        .contact-info {
+            color: #666;
+            line-height: 1.6;
+        }
+        /* 版权栏 */
+        .copyright {
+            background-color: #F29C33;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部橙色通栏 -->
+    <div class="top-banner">本草芳华藏橘韵，温养身心伴日常</div>
+
+    <!-- 导航栏 -->
+    <nav>
+        <div class="logo">
+            <i>❤️</i>
+            <div class="logo-text">
+                <span>Lingnan</span>
+                <span>gem</span>
+            </div>
+        </div>
+        <div class="nav-menu">
+            <!-- 导航链接：替换为实际页面路径 -->
+            <a href=" ">主页</a >
+            <a href="juhongwenhua.html">橘红文化体验</a >
+            <a href="产品.html">产品选购</a >
+            <a href="huiyuan.html">订制会员计划</a >
+            <a href="联系我们.html">More</a >
+        </div>
+        <div class="nav-user">35688_</div>
+    </nav>
+
+    <!-- 英雄区 Banner -->
+    <div class="hero-banner">
+        <div class="hero-left">
+            <div class="hero-title">
+                自然滋养<br>邂逅橘红本真
+            </div>
+            <div class="hero-desc">
+                凝聚橘红千年自然精粹，融文化体验与康养美学，针对不同年龄段打造专属体验方案。趣味启蒙到深度探究，从手作共创到康养时光，让橘红融入生活与美好，浸润每个年龄段的生活日常。<br><br>
+                臻选承古意，萃享橘红韵。我们以千年传承为基，臻献化州橘红全系列臻品——清润养肺的橘红饮品、软糯适口的橘红软糖、暗香宜人的橘红香包等等。
+            </div>
+            <div class="hero-btns">
+                <!-- 按钮链接：替换为实际页面路径 -->
+                <a href="juhongwenhua.html" class="btn btn-green">全龄体验</a >
+                <a href="产品.html" class="btn btn-orange">橘红甄选</a >
+            </div>
+        </div>
+        <div class="hero-right">
+            <!-- 替换为你的Banner图片链接 -->
+            <img img src="https://s41.ax1x.com/2026/02/24/pZvylHf.jpg" alt="展示图" style="width:100%;height:auto;">
+        </div>
+    </div>
+
+    <!-- 创新板块 -->
+    <div class="innovation-section">
+        <h2 class="section-title-en">Get to Know Our Products</h2>
+        <p class="section-title-cn">以“全龄体验+全链产品”重构橘红养生新生态</p >
+        <div class="innovation-cards">
+            <div class="card">
+                <div class="card-img">
+                    <!-- 替换为你的产品创新图片链接 -->
+                    <img img src="https://s41.ax1x.com/2026/02/24/pZvyngA.jpg" alt="产品创新">
+                </div>
+                <h3 class="card-title">产品创新</h3>
+                <p class="card-desc">从传统橘红饮片延伸预饮品、软糖、香包等年轻化、生活化的多元品类，让千年本草融入日常。</p >
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <!-- 替换为你的体验创新图片链接 -->
+                    <img img src="https://s41.ax1x.com/2026/02/24/pZvyMut.jpg" alt="体验创新">
+                </div>
+                <h3 class="card-title">体验创新</h3>
+                <p class="card-desc">打造全龄式服务，让不同人群都能亲身感受橘红的文化与价值。</p >
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <!-- 替换为你的模式创新图片链接 -->
+                    <img img src="https://s41.ax1x.com/2026/02/24/pZvyujI.jpg" alt="模式创新">
+                </div>
+                <h3 class="card-title">模式创新</h3>
+                <p class="card-desc">齐聚产地、用户与专业人才，构建“产品+体验+文化”的闭环，让橘红变为人人可享的养生日。</p >
+            </div>
+        </div>
+    </div>
+
+    <!-- 本草精华板块 -->
+    <div class="herb-section">
+        <h2 class="herb-title">本草精华·探索橘红奥秘</h2>
+        <p class="herb-desc">化州橘红专属空间——亲手制作橘红香包与橘红香囊的实用技法，以及关于化州橘红的本草科普、鉴别技巧等干货知识。</p >
+        <!-- 按钮链接：替换为实际页面路径 -->
+        <a href="kechengbao.html" class="btn btn-green">立即体验</a >
+    </div>
+
+    <!-- 领养计划板块 -->
+    <div class="adopt-section">
+        <div class="adopt-img">
+            <!-- 替换为你的橘红树图片链接 -->
+            <img img src="https://s41.ax1x.com/2026/02/24/pZvy8US.jpg" alt="橘红树">
+        </div>
+        <div class="adopt-content">
+            <h2 class="adopt-title">橘红树领养计划</h2>
+            <div class="adopt-list">
+                橘红树领养计划 正式启幕<br>
+                我们以线上云端、线下林间为径，让爱心与绿，在此双向奔赴。<br>
+                ✅ 线下 团队专属领养<br>
+                与同行之人，共认一株橘红。挂牌留名，让团队之名扎根沃土，每一份时光，一份情谊，随树一同生长。<br>
+                ✅ 线下 公益共养林<br>
+                特设公益橘红树，聚微光而成大爱。以此为盼，用心浇灌。<br>
+                每一份善意，都将化作枝叶，向阳而生。<br>
+                ✅ 线上 云端领养<br>
+                个人、群体、公益，三种心意皆可抵达。足不出户，亦可云养一棵生机。<br>
+                见证它抽芽、开花、结果，让公益跨越山海，时刻相伴。<br>
+                一树一认养，一护一初心。<br>
+                愿与你一同。<br>
+                守一片橘林，护一方烟火，让化橘红因爱而盛。
+            </div>
+            <!-- 按钮链接：替换为之前的领养详情页 tree-adopt.html -->
+            <a href="shu.html" class="btn btn-green">点击进入</a >
+        </div>
+    </div>
+
+    <!-- 用户评价轮播 -->
+    <div class="carousel" id="testimonialCarousel">
+        <div class="carousel-inner">
+            <div class="carousel-item">
+                <div class="carousel-name">林先生 · 企业团建</div>
+                <div class="carousel-desc">
+                    “公司团建选了这里的橘红手作课，员工们都很喜欢。橘红软糖口感Q弹，香包也能放在办公室安神，把养生融入日常，作为伴手礼送给客户也特别有心意。”
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="carousel-name">陈女士 · 广州游客</div>
+                <div class="carousel-desc">
+                    “带着爸妈参加了橘红文化体验游，不仅亲手做了香包，还跟着专家了解了橘红的种植和药用价值。基地环境特别好，爸妈喝了橘红饮都说喉咙很舒服，是一次特别有意义的养生体验！”
+                </div>
+            </div>
+        </div>
+        <button class="carousel-btn prev-btn" onclick="moveCarousel(-1)">‹</button>
+        <button class="carousel-btn next-btn" onclick="moveCarousel(1)">›</button>
+    </div>
+
+    <!-- 页脚政策与联系 -->
+    <div class="footer-links">
+        <div class="policy-links">
+            <!-- 政策链接：替换为实际页面路径 -->
+            <a href="tuikuang.html">退款政策</a >
+            <a href="yin si z c.html">隐私政策</a >
+            <a href="peisong.html">配送政策</a >
+        </div>
+        <div class="contact-info">
+            基地地址：<br>
+            广东省茂名市化州市<br>
+            橘红核心产区产业园<br><br>
+            联系方式：<br>
+            邮箱：359886235@qq.com<br>
+            电话：18630768887
+        </div>
+    </div>
+
+    <!-- 版权栏 -->
+    <div class="copyright">
+        版权信息 © 2026 一橘千益工作室 版权所有
+    </div>
+
+    <!-- 轮播功能JS -->
+    <script>
+        let currentIndex = 0;
+        const carousel = document.getElementById('testimonialCarousel');
+        const inner = carousel.querySelector('.carousel-inner');
+        const items = carousel.querySelectorAll('.carousel-item');
+        const itemCount = items.length;
+
+        // 移动轮播
+        function moveCarousel(direction) {
+            currentIndex = (currentIndex + direction + itemCount) % itemCount;
+            updateCarousel();
+        }
+
+        // 更新轮播位置
+        function updateCarousel() {
+            inner.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        // 自动轮播（3秒切换一次）
+        let autoPlay = setInterval(() => moveCarousel(1), 3000);
+
+        // 鼠标悬停暂停轮播
+        carousel.addEventListener('mouseenter', () => {
+            clearInterval(autoPlay);
+        });
+
+        // 鼠标离开继续轮播
+        carousel.addEventListener('mouseleave', () => {
+            autoPlay = setInterval(() => moveCarousel(1), 3000);
+        });
+    </script>
+</body>
+</html>

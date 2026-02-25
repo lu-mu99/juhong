@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品选购 | Lingnan gem</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #fafafa;
+        }
+        /* 顶部导航 */
+        .top-banner {
+            background-color: #f7b538;
+            color: #2d6a4f;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+        nav {
+            background-color: #fff;
+            border-bottom: 1px solid #eee;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #2d6a4f;
+        }
+        .logo span {
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 15px;
+        }
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 14px;
+            color: #666;
+        }
+        /* 面包屑 */
+        .breadcrumb {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            font-size: 14px;
+            color: #666;
+        }
+        .breadcrumb a {
+            text-decoration: none;
+            color: #666;
+        }
+        .breadcrumb span {
+            margin: 0 5px;
+        }
+        /* 产品列表 */
+        .product-list {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .product-item {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        .product-item:hover {
+            transform: translateY(-5px);
+        }
+        .product-item a {
+            text-decoration: none;
+            color: #333;
+        }
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .product-info {
+            padding: 15px;
+        }
+        .product-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .product-price {
+            font-size: 14px;
+            color: #2d6a4f;
+        }
+        /* 页脚 */
+        footer {
+            background-color: #fff;
+            border-top: 1px solid #eee;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+            margin-top: 40px;
+        }
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .footer-links a {
+            text-decoration: none;
+            color: #2d6a4f;
+        }
+        .footer-contact {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        .copyright {
+            background-color: #f7b538;
+            color: #2d6a4f;
+            padding: 12px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="top-banner">本草芳华藏橘韵，温养身心伴日常</div>
+    <nav>
+        <div class="logo">
+            <span>❤️ Lingnan gem</span>
+        </div>
+        <div class="nav-links">
+            <a href="zhuye.html">主页</a >
+            <a href="juhongwenhua.html">橘红文化体验</a >
+            <a href="产品.html">产品选购</a >
+            <a href="huiyuan.html">订制会员计划</a >
+            <a href="联系我们.html">More</a >
+        </div>
+        <div class="nav-right">
+            <span>35688...</span>
+            <span>🛒</span>
+        </div>
+    </nav>
+
+    <div class="breadcrumb">
+        <a href="index.html">首页</a >
+        <span>&gt;</span>
+        <span>产品选购</span>
+    </div>
+
+    <div class="product-list">
+        <!-- 润喉糖系列 -->
+        <div class="product-item">
+            <a href="儿童润喉糖.html">
+                <img src="https://i.imgs.ovh/2026/02/25/yNvCPC.jpeg" alt="润喉糖 儿童温和类" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">润喉糖 儿童温和类</div>
+                    <div class="product-price">¥19.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="成年润喉糖.html">
+                <img src="https://s41.ax1x.com/2026/02/25/pZxlvo6.jpg" alt="润喉糖 强效护嗓类" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">润喉糖 强效护嗓类</div>
+                    <div class="product-price">¥19.00</div>
+                </div>
+            </a >
+        </div>
+
+        <!-- 岁时橘礼系列 -->
+        <div class="product-item">
+            <a href="夏.html">
+                <img src="https://s41.ax1x.com/2026/02/25/pZx1SJO.jpg" alt="岁时橘礼 夏小暑" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">"岁时橘礼"季度盒产品组合-夏·小暑</div>
+                    <div class="product-price">¥218.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="春.html">
+                <img src="https://s41.ax1x.com/2026/02/25/pZxlzFK.jpg" alt="岁时橘礼 春惊蛰" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">"岁时橘礼"季度盒产品组合-春·惊蛰</div>
+                    <div class="product-price">¥258.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="冬.html">
+                <img src="https://s41.ax1x.com/2026/02/25/pZxl4oV.jpg" alt="岁时橘礼 冬冬至" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">"岁时橘礼"季度盒产品组合-冬·冬至</div>
+                    <div class="product-price">¥598.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="秋.html">
+                <img src="https://s41.ax1x.com/2026/02/25/pZxlhd0.jpg" alt="岁时橘礼 秋白露" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">"岁时橘礼"季度盒产品组合-秋·白露</div>
+                    <div class="product-price">¥398.00</div>
+                </div>
+            </a >
+        </div>
+
+        <!-- 香薰系列 -->
+        <div class="product-item">
+            <a href="安枕.html">
+                <img src="https://i.imgs.ovh/2026/02/25/yNrNJa.jpeg" alt="安枕橙香" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">安枕橙香</div>
+                    <div class="product-price">¥65.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="橘颂.html">
+                <img src="https://i.imgs.ovh/2026/02/25/yNriwt.jpeg" alt="橘颂暖居" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">橘颂暖居</div>
+                    <div class="product-price">¥60.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="醒神.html">
+                <img src="https://i.imgs.ovh/2026/02/25/yNv7Lq.jpeg" alt="醒神橘光" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">醒神橘光</div>
+                    <div class="product-price">¥49.00</div>
+                </div>
+            </a >
+        </div>
+
+        <!-- 软糖系列 -->
+        <div class="product-item">
+            <a href="软糖护眼.html">
+                <img src="https://i.imgs.ovh/2026/02/25/yNr17h.jpeg" alt="橘红软糖-护眼款" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">橘红软糖--护眼款</div>
+                    <div class="product-price">¥42.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="四季茶礼.html">
+                <img src="https://i.imgs.ovh/2026/02/25/yNrXlr.jpeg" alt="「四时橘礼」四季人文茶礼" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">"四时橘礼"四季人文茶礼</div>
+                    <div class="product-price">¥98.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="膏.html">
+                <img src="https://t15.baidu.com/it/u=1056537267,631723486&fm=224&app=112&f=JPEG?w=500&h=500" alt="「本味琼膏」经典蜜炼橘红膏" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">"本味琼膏"经典蜜炼橘红膏</div>
+                    <div class="product-price">¥328.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="橘韵小方.html">
+                <img src="https://s41.ax1x.com/2026/02/25/pZxljdx.jpg" alt="「橘韵小方」冷泡冻干茶块" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">"橘韵小方"冷泡冻干茶块</div>
+                    <div class="product-price">¥99.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="软糖美容.html">
+                <img src="https://i.imgs.ovh/2026/02/25/yNrxjx.jpeg" alt="橘红软糖-美容款" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">橘红软糖--美容款</div>
+                    <div class="product-price">¥30.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="软糖情绪.html">
+                <img src="https://i.imgs.ovh/2026/02/25/yNr3Ae.jpeg" alt="橘红软糖-情绪款" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">橘红软糖--情绪款</div>
+                    <div class="product-price">¥28.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="糕点.html">
+                <img src="https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fimg.alicdn.com%2Fbao%2Fuploaded%2Fi3%2F278712652%2FO1CN01J5HbrS1VSes4KwcZ6_%21%21278712652.jpg&refer=http%3A%2F%2Fimg.alicdn.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1774609990&t=6f140fd10ef1a96b3e372a8772a42f85" alt="橘红糕点" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">橘红糕点</div>
+                    <div class="product-price">¥30.00</div>
+                </div>
+            </a >
+        </div>
+
+        <!-- 香包系列 -->
+        <div class="product-item">
+            <a href="防注.html">
+                <img src="https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fimg.alicdn.com%2Fbao%2Fuploaded%2Fi4%2F1600347889%2FO1CN01YDASOd289DBJFUpdW_%21%211600347889.jpg&refer=http%3A%2F%2Fimg.alicdn.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1774611698&t=ce8f3eb94baa5ba0c2f1e61c6fdb44df" alt="防蛀清香囊" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">防蛀清香囊</div>
+                    <div class="product-price">¥19.00</div>
+                </div>
+            </a >
+        </div>
+        <div class="product-item">
+            <a href="安神.html">
+                <img src="https://img2.baidu.com/it/u=627270920,4039727345&fm=253&app=138&f=JPEG?w=800&h=800" alt="安神助眠囊" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">安神助眠囊</div>
+                    <div class="product-price">¥28.00</div>
+                </div>
+            </a >
+        </div>
+
+        <!-- 固体饮料 -->
+        <div class="product-item">
+            <a href="固体.html">
+                <img src="https://img1.baidu.com/it/u=2875816376,2667505869&fm=253&fmt=auto&app=138&f=JPEG?w=692&h=500" alt="橘红固体饮料" class="product-img">
+                <div class="product-info">
+                    <div class="product-title">橘红固体饮料</div>
+                    <div class="product-price">¥25.00</div>
+                </div>
+            </a >
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="tuikuang.html">退款政策</a >
+            <a href="yin si z c.html">隐私政策</a >
+            <a href="peisong.html">配送政策</a >
+        </div>
+        <div class="footer-contact">
+            <div>基地地址：广东省茂名市化州市橘红核心产区产业园</div>
+            <div>联系方式：邮箱：3568862135@qq.com | 电话：19830176887</div>
+        </div>
+        <div class="copyright">版权信息 © 2026 一橘千益工作室 版权所有</div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全龄式橘红文化体验 | Lingnan gem</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f8f5f0;
+        }
+        .header-banner {
+            background-color: #e67e22;
+            color: #fff;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+        .navbar {
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo i {
+            color: #27ae60;
+        }
+        .logo-text {
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+        }
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            font-size: 14px;
+        }
+        .nav-links a:hover {
+            color: #27ae60;
+        }
+        .user-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 14px;
+            color: #555;
+        }
+        .hero {
+            background-color: #fff;
+            margin: 20px auto;
+            width: 95%;
+            max-width: 1200px;
+            display: flex;
+            align-items: center;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .hero-img {
+            flex: 1;
+            margin-right: 30px;
+        }
+        .hero-img img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .hero-text {
+            flex: 1.5;
+        }
+        .hero-text h1 {
+            color: #2c3e50;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        .hero-text p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 24px;
+            color: #2c3e50;
+            margin: 40px 0 30px;
+        }
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            width: 95%;
+            max-width: 1200px;
+            margin: 0 auto 60px;
+        }
+        .experience-card {
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .experience-card:hover {
+            transform: translateY(-5px);
+        }
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card-info {
+            padding: 15px;
+        }
+        .card-title {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .detail-btn {
+            display: block;
+            width: 80%;
+            margin: 15px auto 0;
+            padding: 8px 0;
+            background-color: #27ae60;
+            color: #fff;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        .detail-btn:hover {
+            background-color: #219653;
+        }
+        .footer {
+            background-color: #fff;
+            padding: 30px 0;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+        .footer-links a {
+            color: #27ae60;
+            text-decoration: none;
+        }
+        .footer-contact {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-banner">
+        本草芳华藏橘韵，温养身心伴日常
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <i>❤️</i>
+            <div class="logo-text">Lingnan<br>gem</div>
+        </div>
+        <div class="nav-links">
+            <a href="zhuye.html">主页</a >
+            <a href="juhongwenhua.html">橘红文化体验</a >
+            <a href="产品.html">产品选购</a >
+            <a href="huiyuan.html">订制会员计划</a >
+            <a href="联系我们.html">More</a >
+        </div>
+        <div class="user-area">
+            <span>👤 35688_</span>
+            <span>🛍️</span>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-img">
+            <img src="https://s41.ax1x.com/2026/02/24/pZvWPud.jpg" alt="橘红文化底蕴">
+        </div>
+        <div class="hero-text">
+            <h1>Welcome</h1>
+            <p>凝千年化橘红底蕴，为全年龄段打造专属文化与康养体验之旅</p >
+            <p>我们以全龄段分层设计为核心，将化橘红的千年文化、非遗技艺与现代康养理念深度融合，为每个年龄段定制专属体验</p >
+        </div>
+    </section>
+
+    <h2 class="section-title">全龄式橘红文化体验</h2>
+
+    <div class="experience-grid">
+        <!-- 6-12岁儿童 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://img0.baidu.com/it/u=3774999759,1564882114&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500" alt="6-12岁儿童（小学段）橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">6-12岁儿童（小学段）<br>橘红文化体验</div>
+                <a href="6-12方案.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 13-17岁青少年 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://s41.ax1x.com/2026/02/24/pZvW6PK.jpg" alt="13-17岁青少年（中学段）橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">13-17岁青少年（中学段）<br>橘红文化体验</div>
+                <a href="13-17方案.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 18-24岁一日大学生（非中医药） -->
+        <div class="experience-card">
+            <img class="card-img" src="https://t8.baidu.com/it/u=4244492237,1360266886&fm=193" alt="18-24岁一日大学生橘红文化体验（非中医药专业）">
+            <div class="card-info">
+                <div class="card-title">18-24岁一日大学生<br>橘红文化体验（非中医药专业）</div>
+                <a href="18-24一日非中医院.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 18-24岁三日大学生（非中医药） -->
+        <div class="experience-card">
+            <img class="card-img" src="https://img0.baidu.com/it/u=4194086282,1863547828&fm=253&fmt=auto&app=138&f=JPEG?w=749&h=500" alt="18-24岁三日大学生橘红文化体验（非中医药专业）">
+            <div class="card-info">
+                <div class="card-title">18-24岁三日大学生<br>橘红文化体验（非中医药专业）</div>
+                <a href="18-24三日非中医院.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 18-24岁一日大学生（中医药） -->
+        <div class="experience-card">
+            <img class="card-img" src="https://copyright.bdstatic.com/vcg/creative/4a55a83067f4009b91c2e60acc0c36a4ca5e9e13.jpg" alt="18-24岁一日大学生橘红文化体验（中医药专业）">
+            <div class="card-info">
+                <div class="card-title">18-24岁一日大学生<br>橘红文化体验（中医药专业）</div>
+                <a href="18-24一日中医药.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 18-24岁三日大学生（中医药） -->
+        <div class="experience-card">
+            <img class="card-img" src="https://img2.baidu.com/it/u=2667583201,2730820947&fm=253&fmt=auto&app=120&f=JPEG?w=1200&h=800" alt="18-24岁三日大学生橘红文化体验（中医药专业）">
+            <div class="card-info">
+                <div class="card-title">18-24岁三日大学生<br>橘红文化体验（中医药专业）</div>
+                <a href="18-24三日中医药.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 25-35岁一日 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://copyright.bdstatic.com/vcg/creative/9b537d1277a3e6ab279b51d3f52f87ea21c61fe6.jpg" alt="25-35岁一日橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">25-35岁一日<br>橘红文化体验</div>
+                <a href="25-35一日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 25-35岁三日 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://copyright.bdstatic.com/vcg/creative/b8564256f9482efb1f19adaf7377fc43.jpg@wm_1,k_cGljX2JqaHdhdGVyLmpwZw==" alt="25-35岁三日橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">25-35岁三日<br>橘红文化体验</div>
+                <a href="25-35三日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 25-35岁五日 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://q1.itc.cn/q_70/images03/20250916/7a7dedc81be54a499b5e3df90ef725be.png" alt="25-35岁五日橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">25-35岁五日<br>橘红文化体验</div>
+                <a href="25-35五日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 36-59岁一日（活力平衡型） -->
+        <div class="experience-card">
+            <img class="card-img" src="https://img10.360buyimg.com/img/jfs/t1/354558/18/9651/219359/6912a98bFb687f0ec/67a6dd97ce20eb93.jpg" alt="36-59岁一日橘红文化体验（活力平衡型）">
+            <div class="card-info">
+                <div class="card-title">36-59岁一日橘红文化体验<br>（36-50岁 活力平衡型）</div>
+                <a href="活力一日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 36-59岁三日（活力平衡型） -->
+        <div class="experience-card">
+            <img class="card-img" src="https://qcloud.dpfile.com/pc/hWKzypQeHd_SuStzOeCJPlfmBiwkfgciZB4JjUg2joJMGmi1e4xEyNRs4L93muE8.jpg" alt="36-59岁三日橘红文化体验（活力平衡型）">
+            <div class="card-info">
+                <div class="card-title">36-59岁三日橘红文化体验<br>（36-50岁 活力平衡型）</div>
+                <a href="活力三日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 36-59岁一日（舒适康养型） -->
+        <div class="experience-card">
+            <img class="card-img" src="https://pic.rmb.bdstatic.com/bjh/news/c42caf8303ddc9a1c43bccb520d946b3.jpeg" alt="36-59岁一日橘红文化体验（舒适康养型）">
+            <div class="card-info">
+                <div class="card-title">36-59岁一日橘红文化体验<br>（51-59岁 舒适康养型）</div>
+                <a href="舒服一日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 36-59岁三日（舒适康养型） -->
+        <div class="experience-card">
+            <img class="card-img" src="https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fb-ssl.duitang.com%2Fuploads%2Fitem%2F201812%2F04%2F20181204011256_42Wuy.jpeg&refer=http%3A%2F%2Fb-ssl.duitang.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1774586014&t=b7f7ff658ac74669f8d37054ec9d601b" alt="36-59岁三日橘红文化体验（舒适康养型）">
+            <div class="card-info">
+                <div class="card-title">36-59岁三日橘红文化体验<br>（51-59岁 舒适康养型）</div>
+                <a href="舒服三日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 60岁以上一日 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://p8.itc.cn/images01/20231201/e8aec4d907ff4cd8b05d8c70fd0355d2.jpeg" alt="60岁以上一日橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">60岁以上一日<br>橘红文化体验</div>
+                <a href="60一日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 60岁以上三日 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://q9.itc.cn/q_70/images03/20240522/0d0e754c4f3e4fb9bd7ffcdc1203bca7.jpeg" alt="60岁以上三日橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">60岁以上三日<br>橘红文化体验</div>
+                <a href="60三日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 60岁以上七日 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://q1.itc.cn/q_70/images01/20241105/bb2696ff457e41fc877eedfdddb0bcf4.jpeg" alt="60岁以上七日橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">60岁以上七日<br>橘红文化体验</div>
+                <a href="60七日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 家庭式一日 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://img2.baidu.com/it/u=1506083419,3711528233&fm=253&fmt=auto&app=138&f=JPEG?w=750&h=500" alt="家庭式一日橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">家庭式一日<br>橘红文化体验</div>
+                <a href="家庭一日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+
+        <!-- 家庭式三日 -->
+        <div class="experience-card">
+            <img class="card-img" src="https://t8.baidu.com/it/u=4010941386,2353409311&fm=193" alt="家庭式三日橘红文化体验">
+            <div class="card-info">
+                <div class="card-title">家庭式三日<br>橘红文化体验</div>
+                <a href="家庭三日.html" class="detail-btn">查看详细方案</a >
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="tuikuang.html">退款政策</a >
+            <a href="yin si z c.html">隐私政策</a >
+            <a href="peisong.html">配送政策</a >
+        </div>
+        <div class="footer-contact">
+            基地地址：广东省茂名市化州市<br>
+            橘红核心产区果园<br>
+            联系方式：<br>
+            微信：3568884265@qq.com<br>
+            电话：19830768897
+        </div>
+    </footer>
+</body>
+</html>

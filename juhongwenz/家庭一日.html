@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>家庭式一日橘红文化体验</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft Yahei", sans-serif;
+        }
+        body {
+            background-color: #fafafa;
+            padding: 20px 10px;
+        }
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 35px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            position: relative;
+            overflow: hidden;
+        }
+        /* 点缀圆点 */
+        .dot {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            z-index: 0;
+            opacity: 0.6;
+        }
+        .dot-brown { background-color: #d4b59e; }
+        .dot-green { background-color: #8cc269; }
+        .dot1 { top: 10%; left: 5%; }
+        .dot2 { top: 30%; right: 8%; }
+        .dot3 { top: 50%; left: 20%; }
+        .dot4 { top: 70%; right: 25%; }
+        .dot5 { top: 85%; left: 10%; }
+        .dot6 { top: 95%; right: 12%; }
+
+        /* 标题与按钮 */
+        h1 {
+            text-align: center;
+            color: #2d6a4f;
+            font-size: 24px;
+            line-height: 1.4;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        .buy-btn {
+            display: block;
+            width: 110px;
+            height: 32px;
+            line-height: 32px;
+            background-color: #40916c;
+            color: #fff;
+            text-align: center;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+            margin: 0 auto 35px;
+            position: relative;
+            z-index: 1;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* 核心项目区域 */
+        .core-projects {
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        .project-img {
+            flex: 0 0 260px;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .project-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .project-text {
+            flex: 1;
+            font-size: 15px;
+            line-height: 1.7;
+            color: #333;
+        }
+        .project-text strong {
+            color: #2d6a4f;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .project-text ol {
+            margin-left: 20px;
+            margin-bottom: 12px;
+        }
+        .project-text li {
+            margin-bottom: 4px;
+        }
+
+        /* 行程时间表 */
+        .schedule-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+        .schedule-table th, .schedule-table td {
+            padding: 11px 12px;
+            text-align: left;
+            font-size: 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .schedule-table th {
+            width: 180px;
+            color: #2d6a4f;
+            font-weight: 500;
+        }
+        .schedule-table td {
+            color: #333;
+            line-height: 1.6;
+        }
+        .schedule-table .must {
+            color: #2d6a4f;
+            font-weight: 500;
+        }
+
+        /* 响应式适配（手机端） */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 15px;
+            }
+            .core-projects {
+                flex-direction: column;
+                gap: 20px;
+            }
+            .project-img {
+                flex: none;
+                width: 100%;
+            }
+            .schedule-table th {
+                width: 120px;
+            }
+            h1 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 点缀圆点 -->
+        <div class="dot dot-brown dot1"></div>
+        <div class="dot dot-green dot2"></div>
+        <div class="dot dot-brown dot3"></div>
+        <div class="dot dot-green dot4"></div>
+        <div class="dot dot-brown dot5"></div>
+        <div class="dot dot-green dot6"></div>
+
+        <!-- 标题与购买按钮 -->
+        <h1>家庭式一日橘红文化体验</h1>
+        <a href="juhongwenhua.html" class="buy-btn">返回</a >
+
+        <!-- 核心必做&选做项目 -->
+        <div class="core-projects">
+            <div class="project-img">
+                <img src="https://q5.itc.cn/q_70/images03/20250113/f7a1353eb2fd4b48b66f288ac152b67b.jpeg" alt="橘红文化体验">
+            </div>
+            <div class="project-text">
+                <strong>必做项目：</strong>
+                <ol>
+                    <li>橘红溯源沉浸式导览（基础认知，破圈科普）</li>
+                    <li>家庭共作橘红暖心手作（香囊/拓印帆布包/标本书签）</li>
+                    <li>收官必修课（总结、展示、分享、颁证）</li>
+                </ol>
+
+                <strong>选做项目：</strong>
+                <ol>
+                    <li>橘红家庭食养宴DIY</li>
+                    <li>橘红种植基地家庭采收体验（或模拟采收）</li>
+                    <li>家庭橘红自然趣味闯关（奖励文创周边/部分产品）</li>
+                    <li>家庭橘红养生小课堂</li>
+                    <li>家庭橘红文化小剧场</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- 行程时间表 -->
+        <table class="schedule-table">
+            <tr>
+                <th>09:00-09:30</th>
+                <td class="must">家庭签到 开营仪式<br>创意签到：亲子手印树制作，领取“家庭探险家”装备包<br>安全课堂：动画短片+人偶表演讲解安全规则<br>自主选择：勾选当日1项选做项目</td>
+            </tr>
+            <tr>
+                <th>09:30-11:00</th>
+                <td class="must">橘红溯源沉浸式导览<br>文化剧场式开场：5分钟情景短剧《橘红传说》“闻香识橘红”“真假辨一辨”</td>
+            </tr>
+            <tr>
+                <th>11:00-12:30</th>
+                <td class="must">共作橘红暖心手作<br>分龄分组指导：<br>3-6岁组：橘红香囊制作<br>7-9岁组：橘红叶拓印帆布包<br>10-12岁组：橘红标本书签</td>
+            </tr>
+            <tr>
+                <th>12:30-14:00</th>
+                <td>家庭午餐 亲子午休</td>
+            </tr>
+            <tr>
+                <th>14:00-15:30</th>
+                <td>选做项目（任选其一）：<br>1. 橘红家庭食养宴DIY（亲子厨房）<br>2. 橘红种植基地家庭采收体验（户外模拟区）<br>3. 家庭橘红自然趣味闯关（室内外结合）<br>4. 家庭橘红养生小课堂（健康工坊）<br>5. 家庭橘红文化小剧场（迷你剧场）</td>
+            </tr>
+            <tr>
+                <th>15:30-16:00</th>
+                <td>亲子下午茶 作品完善，享用橘红糕点，展示准备</td>
+            </tr>
+            <tr>
+                <th>16:00-17:30</th>
+                <td class="must">收官必修课<br>家庭成果展示会；盛大颁证典礼，颁发《橘红文化传承家庭》证书<br>儿童奖励：“橘红小博士”勋章+成长证书</td>
+            </tr>
+            <tr>
+                <th>17:30</th>
+                <td>自由活动 有序离营</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

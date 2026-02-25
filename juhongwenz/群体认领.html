@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>群体认购种植 - 一橘千益</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fff;
+        }
+        /* 顶部橙色栏 */
+        .top-bar {
+            background-color: #f7941d;
+            color: #fff;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+        /* 导航栏 */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .heart {
+            color: #f7941d;
+            font-size: 20px;
+        }
+        .logo-text {
+            line-height: 1.2;
+        }
+        .logo-text .en {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .logo-text .zh {
+            font-size: 14px;
+            color: #666;
+        }
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+        .nav-links a:hover {
+            color: #f7941d;
+        }
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+        /* 轮播区 */
+        .carousel-section {
+            position: relative;
+            padding: 20px;
+        }
+        .carousel-slider {
+            position: relative;
+            overflow: hidden;
+            height: 400px;
+        }
+        .carousel-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .carousel-slide.active {
+            opacity: 1;
+        }
+        .carousel-slide .bg-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+        .carousel-slide .title-overlay {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255,255,255,0.8);
+            padding: 10px 30px;
+            font-size: 20px;
+            color: #333;
+            z-index: 1;
+        }
+        .carousel-slide .content-card {
+            position: relative;
+            z-index: 1;
+            background: rgba(255,255,255,0.9);
+            border-radius: 8px;
+            padding: 20px;
+            max-width: 400px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .carousel-slide .content-card .card-img {
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50% 50% 0 0;
+        }
+        .carousel-slide .content-card .card-text {
+            flex: 1;
+        }
+        .carousel-slide .content-card .card-text h3 {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .carousel-slide .content-card .card-text .btn {
+            background-color: #5a7d3f;
+            color: #fff;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .carousel-slide .content-card .card-text .btn:hover {
+            background-color: #46632f;
+        }
+        .carousel-controls {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            padding: 0 20px;
+        }
+        .carousel-controls button {
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: #666;
+            cursor: pointer;
+        }
+        .carousel-controls button:hover {
+            color: #5a7d3f;
+        }
+        /* 套餐区 */
+        .package-section {
+            padding: 40px 20px;
+        }
+        .package-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .package-card {
+            text-align: center;
+        }
+        .package-card .icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 15px;
+            background-color: #5a7d3f;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 24px;
+        }
+        .package-card h3 {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .package-card .btn {
+            background-color: #5a7d3f;
+            color: #fff;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .package-card .btn:hover {
+            background-color: #46632f;
+        }
+        .package-card .features {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.8;
+            text-align: left;
+        }
+        /* 页脚 */
+        .footer {
+            background-color: #f9f9f9;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #eee;
+        }
+        .footer-left a {
+            display: block;
+            color: #6da838;
+            text-decoration: none;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        .footer-left a:hover {
+            text-decoration: underline;
+        }
+        .footer-right {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.8;
+        }
+        .footer-right .base-address {
+            margin-bottom: 15px;
+        }
+        .footer-right .contact-way {
+            margin-bottom: 15px;
+        }
+        .footer-right .social-icons {
+            display: flex;
+            gap: 10px;
+        }
+        .footer-right .social-icons a {
+            color: #666;
+            font-size: 16px;
+        }
+        /* 底部版权栏 */
+        .copyright-bar {
+            background-color: #f7941d;
+            color: #fff;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 14px;
+        }
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .carousel-slide .content-card {
+                flex-direction: column;
+                max-width: 300px;
+            }
+            .package-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部橙色栏 -->
+        <div class="top-bar">
+            本草芳华藏橘韵，温养身心伴日常
+        </div>
+
+        <!-- 导航栏 -->
+        <div class="navbar">
+            <div class="logo">
+                <span class="heart">♥</span>
+                <div class="logo-text">
+                    <div class="en">Lingnan gem</div>
+                    <div class="zh">岭南橘宝</div>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="zhuye.html">主页</a >
+                <a href="juhongwenhua.html">橘红文化体验</a >
+                <a href="产品.html">产品选购</a >
+                <a href="huiyuan.html">订制会员计划</a >
+                <a href="联系我们.html">More</a >
+            </div>
+            <div class="user-info">
+                <span>👤 35688...</span>
+                <span>🛍️</span>
+            </div>
+        </div>
+
+        <!-- 轮播区 -->
+        <div class="carousel-section">
+            <div class="carousel-slider">
+                <div class="carousel-slide active" data-index="0">
+                    <img src="https://gips0.baidu.com/it/u=3211363669,3136079377&fm=3074&app=3074&f=PNG?w=2560&h=1440" alt="群体认购种植" class="bg-img">
+                    <div class="title-overlay">群体认购种植</div>
+                    <div class="content-card">
+                        <img src="https://pic.rmb.bdstatic.com/bjh/bc113cb5b168/250425/f9764dca303e6e079f4e23471b3c0dd2.jpeg" alt="群体专属橘红树" class="card-img">
+                        <div class="card-text">
+                            <h3>群体专属橘红树</h3>
+                            <a href="群体专属树.html" class="btn">点击购买</a >
+                        </div>
+                    </div>
+                </div>
+                <!-- 可根据需要添加更多轮播项 -->
+            </div>
+            <div class="carousel-controls">
+                <button class="prev-btn">&lt;</button>
+                <button class="next-btn">&gt;</button>
+            </div>
+        </div>
+
+        <!-- 套餐区 -->
+        <div class="package-section">
+            <div class="package-grid">
+                <!-- 基础养护套餐 -->
+                <div class="package-card">
+                    <div class="icon">●</div>
+                    <h3>基础养护套餐</h3>
+                    <a href="基础养护.html" class="btn">点击购买</a >
+                    <div class="features">
+                        定期基础浇水<br>
+                        基础有机肥施用<br>
+                        基础除草、松土<br>
+                        日常人工养护<br>
+                        线上生长状态记录<br>
+                        基础电子认养证书
+                    </div>
+                </div>
+                <!-- 标准养护套餐（主推） -->
+                <div class="package-card">
+                    <div class="icon">◆</div>
+                    <h3>标准养护套餐（主推）</h3>
+                    <a href="标准养护.html" class="btn">点击购买</a >
+                    <div class="features">
+                        定时定量浇水<br>
+                        专业橘红专用肥<br>
+                        定期除草、修剪整形<br>
+                        病虫害专项防治<br>
+                        专人养护、生长监测<br>
+                        云端成长相册（照片更新）<br>
+                        标准纸质/电子证书
+                    </div>
+                </div>
+                <!-- 高级养护套餐 -->
+                <div class="package-card">
+                    <div class="icon">▲</div>
+                    <h3>高级养护套餐</h3>
+                    <a href="高级养护.html" class="btn">点击购买</a >
+                    <div class="features">
+                        精细化浇水管理<br>
+                        高端有机营养液+专用肥<br>
+                        全程病虫害专业防控<br>
+                        定期修剪、塑形、促花促果<br>
+                        云端可视化成长（视频/照片）<br>
+                        专属铭牌线上展示<br>
+                        一对一成长报告<br>
+                        高级定制证书+公益纪念
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
+        <div class="footer">
+            <div class="footer-left">
+                <a href="tuikuang.html">退款政策</a >
+                <a href="yin si z c.html">隐私政策</a >
+                <a href="peisong.html">配送政策</a >
+            </div>
+            <div class="footer-right">
+                <div class="base-address">
+                    <strong>基地地址：</strong><br>
+                    广东省茂名市化州市<br>
+                    橘红核心产区产业园
+                </div>
+                <div class="contact-way">
+                    <strong>联系方式：</strong><br>
+                    邮箱：3568862356@qq.com<br>
+                    电话：18830768882
+                </div>
+                <div class="social-icons">
+                    <a href="#">📘</a >
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部版权栏 -->
+        <div class="copyright-bar">
+            版权信息 © 2026 — 橘千益工作室 版权所有
+        </div>
+    </div>
+
+    <script>
+        // 轮播逻辑
+        const slides = document.querySelectorAll('.carousel-slide');
+        const prevBtn = document.querySelector('.prev-btn');
+        const nextBtn = document.querySelector('.next-btn');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            slides[index].classList.add('active');
+            currentIndex = index;
+        }
+
+        prevBtn.addEventListener('click', () => {
+            const newIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(newIndex);
+        });
+
+        nextBtn.addEventListener('click', () => {
+            const newIndex = (currentIndex + 1) % slides.length;
+            showSlide(newIndex);
+        });
+
+        // 自动轮播
+        setInterval(() => {
+            const newIndex = (currentIndex + 1) % slides.length;
+            showSlide(newIndex);
+        }, 5000);
+    </script>
+</body>
+</html>
